@@ -13,7 +13,7 @@
 
 - 💬 Ask me about **Django, React, MERN**
 
-- 📫 How to reach me **nasadmansuri909@gmail.com**
+- 📫 How to reach me **nasadmansuri.work@gmail.com** 
 
 - ⚡ Fun fact **I think I am funny**
   
