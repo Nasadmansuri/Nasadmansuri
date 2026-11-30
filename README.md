@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nasadmansuri&label=Profile%20views&color=0e75b6&style=flat" alt="nasadmansuri" /> </p>
 
-- 🔭 I'm currently working on [Whispr](https://whisprapp.pythonanywhere.com/) [LoopAngan](https://loopangan.vercel.app/)
+- 🔭 I'm currently working on [Evently](https://evently-tau-nine.vercel.app/) [Whispr](https://whisprapp.pythonanywhere.com/) [LoopAngan](https://loopangan.vercel.app/) 
 
 - 🌱 I’m currently learning **MongoDB, Express, React & Node (MERN)**
 
